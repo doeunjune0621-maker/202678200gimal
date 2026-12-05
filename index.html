@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>리락쿠마 소개 - 곽도은</title>
+    <link type="text/css" rel="stylesheet" href="style.css">
+    <style>
+        @font-face {
+            font-family: 'TheJamsil5Bold';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/TheJamsil5Bold.woff2') format('woff2');
+            font-weight: 700;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'KOTRAHOPE';
+            src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2110@1.0/KOTRAHOPE.woff2') format('woff2');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        body {
+            font-family: 'KOTRAHOPE', sans-serif;
+            background-color: beige;
+            color: brown;
+            font-size: 18px;
+        }
+        h1, h2, h3 {
+            font-family: 'TheJamsil5Bold', sans-serif;
+        }
+        #mainTitle {
+            color: brown;
+            text-align: left;
+        }
+        .box {
+            background-color: white;
+            padding: 12px;
+            margin-top: 12px;
+        }
+        a {
+            color: brown;
+            text-decoration: none;
+        }
+        a:hover {
+            color: blue;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body onload="showProfile()">
+
+    <div>
+        <h1 id="mainTitle">리락쿠마 소개</h1>
+        <p>웹프로그래밍(G반) 202678200 곽도은</p>
+        <input type="button" value="제목 색 변경" onclick="changeTitleColor()">
+    </div>
+
+    <nav>
+        <h3>목차</h3>
+        <a href="#profile">캐릭터 프로필</a> |
+        <a href="#clip">리락쿠마 영상</a>
+    </nav>
+    <hr>
+
+    <div id="profile" class="box">
+        <h2>캐릭터 프로필</h2>
+        <p>캐릭터를 선택하세요.</p>
+        <form>
+            <select id="charSelect" onchange="showProfile()">
+                <option value="0" selected>리락쿠마</option>
+                <option value="1">코리락쿠마</option>
+                <option value="2">키이로이토리</option>
+                <option value="3">차이로이코구마</option>
+                <option value="4">아와와네코</option>
+            </select>
+        </form>
+        <br>
+        <img id="charImg" src="images/rilak.jpg" width="180" height="180" alt="캐릭터">
+        <div id="charInfo"></div>
+    </div>
+
+    <div id="clip" class="box">
+        <h2>리락쿠마 영상</h2>
+        <video src="media/video.mp4" width="320" height="240" controls></video>
+    </div>
+
+    <footer>
+        <hr>
+        <p>202678200 곽도은</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
