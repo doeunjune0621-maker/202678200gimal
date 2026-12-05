@@ -16,11 +16,11 @@ function showProfile() {
     let idx = sel.selectedIndex;
 
     let imgs = [
-        "images/rilak.jpg",
-        "images/kori.jpg",
-        "images/tori.jpg",
-        "images/koguma.jpg",
-        "images/neko.jpg"
+        "rilak.jpg",
+        "kori.jpg",
+        "tori.jpg",
+        "koguma.jpg",
+        "neko.jpg"
     ];
 
     let img = document.getElementById("charImg");
