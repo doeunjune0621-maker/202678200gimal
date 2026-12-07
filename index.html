@@ -55,4 +55,38 @@
 
     <nav>
         <h3>목차</h3>
-        <a href="#profile
+        <a href="#profile">캐릭터 프로필</a> |
+        <a href="#clip">리락쿠마 영상</a>
+    </nav>
+    <hr>
+
+    <div id="profile" class="box">
+        <h2>캐릭터 프로필</h2>
+        <p>캐릭터를 선택하세요.</p>
+        <form>
+            <select id="charSelect" onchange="showProfile()">
+                <option value="0" selected>리락쿠마</option>
+                <option value="1">코리락쿠마</option>
+                <option value="2">키이로이토리</option>
+                <option value="3">차이로이코구마</option>
+                <option value="4">아와와네코</option>
+            </select>
+        </form>
+        <br>
+        <img id="charImg" src="rilak.jpg" width="180" height="180" alt="캐릭터">
+        <div id="charInfo"></div>
+    </div>
+
+    <div id="clip" class="box">
+        <h2>리락쿠마 영상</h2>
+        <video src="video.webm" width="320" height="240" controls></video>
+    </div>
+
+    <footer>
+        <hr>
+        <p>202678200 곽도은</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
